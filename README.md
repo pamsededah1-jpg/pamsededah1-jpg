@@ -1,16 +1,24 @@
-## Hi there 👋
+# Bonjour, je suis AMETEPE EDAH P. 
+Développeur web · Lagos, Nigeria
 
-<!--
-**pamsededah1-jpg/pamsededah1-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je conçois des sites vitrines et des boutiques e-commerce modernes,
+rapides et adaptés aux mobiles. Mon objectif : transformer vos idées en
+produits web qui attirent et convertissent vos clients.
 
-Here are some ideas to get you started:
+## 🛠️ Technologies
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Ce que je réalise
+- Sites vitrines professionnels pour PME et indépendants
+- Boutiques e-commerce (catalogue, panier, paiement)
+- Interfaces web modernes et responsive
+- Intégration de fonctionnalités sur mesure
+
+##  Me contacter
+-  pamsededah1@gmail.com
+-  [WhatsApp](https://wa.me/22892299539)
+-  [LinkedIn](https://www.linkedin.com/in/edah-mawussi-ametepe-1815713b7)
+-  [Facebook](https://web.facebook.com/ametepe.edah.71)
